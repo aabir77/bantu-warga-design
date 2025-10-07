@@ -1,0 +1,90 @@
+.services-area {
+  text-align: center;
+  padding: 80px 0;
+  background-color: #ffff;
+  font-family: 'popins',sans-serif;
+}
+.services-tittle {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #000;
+}
+.highlight {
+  color: #4a6cf7; 
+}
+.services-para{
+  color: #666;
+  max-width: 650px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+  font-size: 15px;
+
+}
+/* --- Flex Container --- */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px; /* space between cards */
+  max-width: 1200px; /* optional */
+  margin: 0 auto;
+}
+
+.single-services {
+  background: #fff;
+  width: calc(33.333% - 30px); /* 3 per row */
+  padding: 40px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  text-align: center;
+  box-sizing: border-box; /* keeps padding inside width */
+  transition: all 0.3s ease;
+}
+.single-services:hover {     
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);  
+}
+.single-services img {
+width: 50px;
+height: 50px;
+margin-bottom: 15px; 
+}
+.single-service-tittle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #000;
+}
+.single-service-p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.btn{
+  display: inline-block;
+  margin-top: 50px;
+  padding: 12px 30px;
+  background-color: #4a6cf7;
+  color: #fff;
+  border-radius: 8px;  /*to give round shape*/
+  text-decoration: none;  /*remove underline*/
+  font-weight: 500px;
+  transition: background 0.3s ease;   /*poressing it will give you a transition to up*/
+
+}
+.btn:hover {
+  background-color: #3450c5;
+}
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .single-services {
+    width: 45%;  /* 2 per row on tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .single-services {
+    width: 90%;  /* 1 per row on mobile */
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive web Design
+  </title>
+  <style>
+    p:nth-of-type(1){
+      background-color: tomato;
+      color: #fff;
+    }
+     p:nth-of-type(2){
+      background-color: teal;
+      color: #fff;
+    }
+     p:nth-of-type(3){
+      background-color: gray;
+      color: #fff;
+    }
+    @media screen and (min-width: 992px){
+      p:nth-of-type(3){
+        display: none;  /* paragraph 3 will not appear after this 992px*/
+      }
+      .parent{
+        display: flex;   /* to make the paras side by side*/
+      }
+      .parent > * {      /* to give same size to every para*/
+         flex: 1;
+      }
+      @media screen and (min-width: 1200px) {
+        p:nth-of-type(3){
+          display: block;  /* now paragraph 3 will appear in desktop size( > 1200) */
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+    <div class="parent">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam quibusdam, repellat saepe ex earum assumenda? Expedita voluptas repellendus non minima veniam sequi sint eligendi ducimus iusto tempore corrupti cupiditate enim deleniti nostrum molestias, perferendis praesentium labore iure quam. Asperiores incidunt harum obcaecati sit atque dolorem tenetur minima? Nobis, mollitia molestiae quos beatae dicta esse tenetur sit exercitationem, harum deserunt maxime, expedita illo ipsam alias veniam laborum? Inventore mollitia facilis incidunt quis fugiat nesciunt impedit quasi repudiandae amet quia, aspernatur praesentium sint iste molestiae laborum accusantium consectetur quo! Maxime iusto praesentium aut cupiditate beatae maiores! Excepturi assumenda reiciendis nisi unde modi.</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad molestiae libero ullam animi sit quos, voluptate illum nostrum fuga. Dolor dicta ratione at ducimus adipisci? Minima tenetur consequuntur eum. Modi, ipsam nostrum laudantium cumque quis vitae placeat, necessitatibus rem animi qui esse in cum libero ea ipsa! Perspiciatis, consequatur quia?</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum delectus inventore nisi voluptates ea asperiores quibusdam debitis assumenda commodi! Quasi voluptates corporis placeat porro rem numquam, dignissimos laborum officiis vel.</p>
+    </div>
+</body>
+</html>
